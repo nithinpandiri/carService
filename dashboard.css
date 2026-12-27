@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6;
+}
+h1{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 28px;
+}
+.tag-line
+{
+    padding-bottom: 10px;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top
+{
+    background-color: #172B4D;
+    padding: 12px;
+    padding-left: 20px;
+    color: #f3f5f9;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.portal
+{
+    color: rgba(131, 199, 13, 0.971);
+    background-color: #065F46;
+    border-radius: 12px;
+    padding: 5px 10px;
+}
+.body-tag
+{
+    text-align: center;
+    padding: 15px;
+}
+.middle
+{
+    /* display: flex;
+    justify-content: space-evenly;
+    align-items: center; */
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit,260px);
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.card 
+{
+    background-color: #ffffff;
+    border-radius: 11px;
+    box-shadow: 4px 2px 8px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    width: 100%;
+    min-height: 190px;
+    padding: 6px;
+}
+.card h4{
+    padding: 8px;
+    width: 80%;
+    
+}
+.card p{
+    padding: 8px;
+    margin-bottom: 20px;
+}
+.card:hover{
+    transform: translateY(-4px);
+}
+.fa-file-circle-plus{
+    font-size: 20px;
+    padding: 6px;
+    color: #3984D6;
+}
+.fa-clipboard-list{
+    font-size: 20px;
+    padding: 6px;
+    color: #16a085;
+}
+.number{
+    display: inline;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+.one{
+    background-color: #dbeafe;
+    color: #3984d6;
+}
+.two{
+    background-color: #d1fae5;
+    color: #16a085;
+}
+.Logout-card
+{
+    
+    background-color: #ffffff;
+    border-radius: 11px;
+    box-shadow: 4px 2px 8px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    width: 100%;
+    min-height: 100px;
+    padding: 6px;
+}
+.footer
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,360px);
+    padding: 20px;
+    justify-content: center;
+}
+.Logout-card:hover
+{
+    transform: translateY(-4px);
+}

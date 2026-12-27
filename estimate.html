@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estimate.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="top">
+    <a href="dashboard.html"><p class="back">Back</p></a>
+    <div class="title">
+    <h4>Create New Estimate</h4>
+    <p>Fill in the details to calculate the cost.</p>
+    </div>
+    </div>
+    <div class="middle">
+    <div class="customer-card">
+        <h5><span class="num">1</span>  Customer details</h5>
+        <input type="text" placeholder="Customer name">
+        <input type="tel" placeholder="Phone number">
+    </div>
+
+    
+    <div class="customer-card">
+        <h5><span class="num">2</span> Car type</h5>
+        <div class="car-type">
+        <div class="car-option" data-type="hatchback">
+            <i class="fa-solid fa-car"></i>
+            <p>Hatchback</p>
+        </div>
+        <div class="car-option" data-type="sedan">
+            <i class="fa-solid fa-car-side"></i>
+            <p>Sedan</p>
+        </div>
+        <div class="car-option" data-type="suv">
+            <i class="fa-solid fa-truck-monster"></i>
+            <p>SUV</p>
+        </div>
+    </div>
+    </div>
+
+    <div class="customer-card">
+        <h5><span class="num">3</span>  Select Items</h5>
+        <input type="text" placeholder="Search" id="search"><br><br>
+
+        <button id="servicesBtn" class="btn">Services</button>
+        <button id="partsBtn" class="btn">Body parts</button>
+        <div id="itemsContainer">
+            
+        </div>
+
+    </div>
+    </div>
+    <script src="estimate.js"></script>
+</body>
+</html>

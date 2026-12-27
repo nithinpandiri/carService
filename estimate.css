@@ -1,0 +1,159 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6
+}
+a{
+    text-decoration: none;
+    color: #93c5fd;
+}
+
+.top{
+    
+    background-color: #172B4D;
+    padding: 24px 40px;
+    /* background: linear-gradient(#0a0a14,#1a3a8a); */
+    /* padding-left: 20px; */
+    color: #f3f5f9;
+    border-radius: 12px;
+    /* border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px; */
+    height: 18vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 20px 40px;
+    
+}
+.back{
+    display: inline;
+    margin-bottom: 40px;
+    color: #3b9eff;
+    text-decoration: none;
+}
+.title h4{
+    margin: 0 0 4px;
+    padding-bottom: 2px;
+}
+.title p{
+    margin: 0;
+}
+
+.num{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 6px 10px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #cde3fb;
+    color: navy;
+}
+
+.customer-card{
+    padding: 12px;
+    background-color: #fff;
+    margin: 20px;
+    border-radius: 11px;
+    box-shadow: 4px 2px 8px rgba(0, 0, 0, 0.25);
+    width: 90%;
+    min-height: 100px;
+}
+h5{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+}
+
+.customer-card input{
+    height: 30px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 16px;
+    outline-color: #afafaf;
+    padding: 10px 12px;
+    width: 45%;
+
+}
+.car-type{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 11px;
+}
+.car-option{
+    margin-top: 12px;
+    text-align: center;
+    padding: 12px 6px;
+    border-radius: 10px;
+    color: #6b7280;
+    cursor: pointer;
+    border: 2px solid ;
+    
+}
+
+.car-option i{
+    display: block;
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+.car-option.selected{
+    border-color: #2563eb;
+    background: #eff6ff;
+    color: #2563eb;
+}
+.item{
+    display: flex;
+    align-items: center;
+    padding: 13px;
+    margin-top: 8px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+
+}
+.item span{flex: 1;}
+.item input[type ="checkbox"]{display: none;}
+/* .item span {flex: 1;}*/
+.item b{ color: #16a34a;} 
+
+.item:has(input:checked){
+    border-color: #16a34a;
+    background-color: #f0fdf4;
+}
+.item:has(input:checked)::after{
+    content: ">";
+    color: #16a34a;
+    margin-left: 8px;
+}
+/* .item::after{
+    content: "";
+    width: 20px;
+} */
+ .btn{
+    padding: 6px;
+    border: 2px solid rgb(158, 157, 157);
+    border-radius: 10px;
+    background-color: white;
+    width: 40%;
+    cursor: pointer;
+    
+ }
+ .btn:hover{
+    background-color: rgb(193, 193, 193);
+ }
+ .middle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
