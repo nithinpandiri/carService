@@ -39,5 +39,9 @@ btn.addEventListener("click",function(){
     msg.textContent="Welcome," + user.name;
     msg.style.color="green";
 
+setTimeout(() => {
+  window.location.href = "dashboard.html";
+}, 1000);
+
 
 });
